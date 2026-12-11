@@ -24,6 +24,30 @@
           "value": "本题考察这一不对称场景中，达到最优阈值的 Bell 检验是否在每个设置处都必须保留独立的失效输出。答案将确定能否在保持对阈值以上的效率敏感的同时，至少在一个设置处合并失效输出。"
         }
       },
+      "review": {
+        "boundary_cases": "The strict-violation interval excludes the threshold itself and includes unit efficiency. For coefficient comparisons the other party's output set includes failure.",
+        "correspondence": {
+          "conclusion": "At each input of either party and for each successful value of that party, the failure and successful coefficients must differ for at least one input and output of the other party.",
+          "correspondence": "Finite input indices, Boolean success values and optional Boolean outcomes encode the printed domains. The two inequalities and both coefficient-profile comparisons give the corresponding implications and conjunction.",
+          "definitions": "Use the equation seven bit-parity box, the common independent detection loss from equation three, and the deterministic vertices of the enlarged local polytope from the preliminaries.",
+          "hypotheses": "The real coefficient table and bound are fixed. Every deterministic pair satisfies the local bound, and the same witness is strictly violated at every physical efficiency above five ninths.",
+          "reviewer": "site-review-MFIAOBrzN4nwXJdH2UHGK9H5xZY5l86tgyTfPMTycPo",
+          "scope": "The question concerns the fixed three-by-four generalized PR box. The facet designation describes equation thirteen. The symmetric threshold conjecture and the question about quantum efficiency have separate targets.",
+          "source_statement": "In the asymmetric-case paragraph spanning printed pages ten and eleven before equation thirteen, Cope explicitly asks whether treating failure differently from the valid outcomes at all input choices is necessary."
+        },
+        "dependencies": "Cope's equations three and seven and the local-polytope definition determine the loss and local tests. Page six supplies the optimum criterion and lifted-output comparison. The frozen Lean file imports Mathlib.",
+        "domains": "Alice has three input labels and Bob has four. Each has two successful outcomes and a failure outcome. Coefficients, the bound, and the efficiency have real type.",
+        "evidence": {
+          "audit_sha256": "f8e2445048f0a2542822ef891e99de60e2c90308720f3051ecb8011e9e7e416f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8e5e150774b4ab79a4163606f90ea2e64f473ab1c42016484de667a737276bb9"
+        },
+        "nonvacuity": "Cope's page six construction makes the box local up to five ninths. His appendix provides a locally valid witness for every efficiency above that threshold.",
+        "preparer": "site-publication-8e9e1376bec03857b25b7269047860f9ac424f7b",
+        "reviewer": "site-review-MFIAOBrzN4nwXJdH2UHGK9H5xZY5l86tgyTfPMTycPo",
+        "source_sha256": "aa07df010b4a9d72841e8a1da2491cbbdeea9888a469bd66f9a831df754a32cb",
+        "target_digest": "3ea5febfb5f1b2e45bfed579e5c134836309c8c26fbdcb899c6f45a2fb7e9d20"
+      },
       "source": {
         "authors": [
           "Thomas Cope"
@@ -34,7 +58,7 @@
         "revision": "8e9e1376bec03857b25b7269047860f9ac424f7b",
         "sha256": "aa07df010b4a9d72841e8a1da2491cbbdeea9888a469bd66f9a831df754a32cb"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "3ea5febfb5f1b2e45bfed579e5c134836309c8c26fbdcb899c6f45a2fb7e9d20"
     }
   }
