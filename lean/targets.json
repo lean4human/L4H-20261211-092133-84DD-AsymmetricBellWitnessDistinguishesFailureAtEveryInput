@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-092133-84DD-AsymmetricBellWitnessDistinguishesFailureAtEveryInput",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $X=\\{0,1,2\\}$ and $Y=\\{0,1,2,3\\}$ be Alice’s and Bob’s input sets, and let $O=\\{0,1,F\\}$ be the output alphabet after adding the failure outcome $F$. Use the lossy version $p_\\eta$ of the generalized PR box defined below. Suppose a real coefficient array $s=(s^{xy}_{a'b'})$ with $x\\in X$, $y\\in Y$, $a',b'\\in O$, and a real bound $k$ give a Bell inequality valid on the local polytope. Thus\n$$\n\\sum_{x\\in X,\\,y\\in Y}s_{f(x)g(y)}^{xy}\\le k\n\\qquad\\text{for all }f:X\\to O,\\ g:Y\\to O.\n$$\n\nSuppose the same pair $(s,k)$ is strictly violated by $p_\\eta$ at every efficiency above the no-signalling threshold:\n$$\n\\sum_{x\\in X,\\,y\\in Y}\\sum_{a',b'\\in O}s_{a'b'}^{xy}\\,p_\\eta(a',b'\\mid x,y)>k\n\\qquad \\left(\\tfrac59<\\eta\\le1\\right).\n$$\n\nMust every such pair $(s,k)$ distinguish failure from each successful output at each input of both parties, in the following sense?\n$$\n\\forall x\\in X\\ \\forall a\\in\\{0,1\\}\\ \\exists y\\in Y\\ \\exists b'\\in O:\n\\quad s_{Fb'}^{xy}\\ne s_{ab'}^{xy},\n$$\n$$\n\\forall y\\in Y\\ \\forall b\\in\\{0,1\\}\\ \\exists x\\in X\\ \\exists a'\\in O:\n\\quad s_{a'F}^{xy}\\ne s_{a'b}^{xy}\\,?\n$$\n\nA negative answer amounts to a single witness of the same threshold with an input of either party at which the failure coefficients agree with those of some successful output for every input and output of the other party.",
+          "title": "Must an optimal asymmetric Bell witness distinguish detection failure at every input?",
+          "value": "The question asks whether threshold-optimal Bell tests in this asymmetric scenario inherently need a separate failure outcome at every setting. The answer determines whether one can simplify such a test by merging a failure outcome at even one setting without losing sensitivity above the threshold."
+        },
+        "zh": {
+          "statement": "设 Alice 和 Bob 的输入集合分别为 $X=\\{0,1,2\\}$ 和 $Y=\\{0,1,2,3\\}$，加入失效输出 $F$ 后的输出集合为 $O=\\{0,1,F\\}$。取下文定义的广义 PR 盒损失分布 $p_\\eta$。设实系数表 $s=(s^{xy}_{a'b'})$（其中 $x\\in X$、$y\\in Y$、$a',b'\\in O$）和实数界 $k$ 给出一条在局域多面体上有效的 Bell 不等式，即\n$$\n\\sum_{x\\in X,\\,y\\in Y}s_{f(x)g(y)}^{xy}\\le k\n\\qquad\\text{对所有 }f:X\\to O,\\ g:Y\\to O.\n$$\n\n再设对于超过无信号阈值的每个效率，$p_\\eta$ 都严格违反同一对 $(s,k)$ 所给出的不等式：\n$$\n\\sum_{x\\in X,\\,y\\in Y}\\sum_{a',b'\\in O}s_{a'b'}^{xy}\\,p_\\eta(a',b'\\mid x,y)>k\n\\qquad \\left(\\tfrac59<\\eta\\le1\\right).\n$$\n\n是否每一对这样的 $(s,k)$ 都必须在双方的每个输入处，把失效与两个成功输出分别区分开来？具体地说，是否必有\n$$\n\\forall x\\in X\\ \\forall a\\in\\{0,1\\}\\ \\exists y\\in Y\\ \\exists b'\\in O:\n\\quad s_{Fb'}^{xy}\\ne s_{ab'}^{xy},\n$$\n$$\n\\forall y\\in Y\\ \\forall b\\in\\{0,1\\}\\ \\exists x\\in X\\ \\exists a'\\in O:\n\\quad s_{a'F}^{xy}\\ne s_{a'b}^{xy}\\,?\n$$\n\n否定答案等价于存在一条见证同一阈值的不等式，使某一方在至少一个输入处的失效系数，与该处某个成功输出的系数，在另一方的所有输入和输出上都相同。",
+          "title": "最优的不对称 Bell 见证是否必须在每个输入处区分检测失效？",
+          "value": "本题考察这一不对称场景中，达到最优阈值的 Bell 检验是否在每个设置处都必须保留独立的失效输出。答案将确定能否在保持对阈值以上的效率敏感的同时，至少在一个设置处合并失效输出。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Thomas Cope"
+        ],
+        "locator": "Supplementary material, optimal inequality for the asymmetric case, paragraph spanning printed pages ten and eleven immediately before equation thirteen.",
+        "path": "README.md",
+        "prior_credit": "Thomas Cope proved the local lower bound for this asymmetric scenario by combining two simulation strategies and supplied a facet inequality that reaches the threshold and distinguishes failure at every input. He asked whether every witness reaching the threshold must have this property.",
+        "revision": "8e9e1376bec03857b25b7269047860f9ac424f7b",
+        "sha256": "aa07df010b4a9d72841e8a1da2491cbbdeea9888a469bd66f9a831df754a32cb"
+      },
+      "state": "preparing",
+      "target_digest": "3ea5febfb5f1b2e45bfed579e5c134836309c8c26fbdcb899c6f45a2fb7e9d20"
+    }
+  }
 }
