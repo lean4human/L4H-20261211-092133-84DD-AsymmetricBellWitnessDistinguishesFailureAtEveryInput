@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Input label zero is available to each party. The largest labels are two for Alice and three for Bob. Failure is an option at every setting.",
+      "clause": "scenario-and-coefficients",
+      "conclusion": "Each pair satisfying the two hypotheses must separately distinguish failure from both successful values at every input on both sides.",
+      "definitions": "The elements of Fin 3 and Fin 4 are the two sets of input labels. Each Option Bool has two successful outputs and the failure output.",
+      "dependencies": "The type uses Mathlib and the usual finite sets, Boolean values, option types and real numbers.",
+      "hypotheses": "The manuscript fixes the lossy generalized PR box and asks about arbitrary real coefficients and a real bound subject to the two witness conditions.",
+      "nonvacuity": "The finite input sets and both three-element output sets are inhabited. Cope supplies a witness satisfying the restrictions on coefficient tables.",
+      "quantifiers": "The outer binders range over every real coefficient table indexed by the two inputs and two outputs, and every real local bound.",
+      "scope_and_credit": "Cope fixes the asymmetric three-input and four-input scenario in the supplement. Facet status belongs to his example.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "An input of zero makes the inner product zero. Leading zeroes and the high bit of Bob's label three are both handled by the quotient.",
+      "clause": "parity-box",
+      "conclusion": "The successful-output branch of lossyBox multiplies the parity-box mass by the square of the efficiency.",
+      "definitions": "On these input labels the remainder and quotient on division by two give the low and high bits. The sum of the products reduced modulo two is their binary inner product.",
+      "dependencies": "Equation seven fixes the generalized PR box. The target computes its parity using natural-number arithmetic and Boolean equality.",
+      "hypotheses": "The probability for successful outcomes is one half on the prescribed exclusive-or parity and zero on the opposite parity.",
+      "nonvacuity": "At each input pair exactly two Boolean pairs have the required parity. Each party's successful marginal therefore assigns one half to each value.",
+      "quantifiers": "The definition evaluates the same fixed box at every Alice and Bob input pair and every pair of successful Boolean values.",
+      "scope_and_credit": "Cope uses the specified generalized PR box in the asymmetric example. No arbitrary parity matrix is quantified in the frozen question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero efficiency only double failure occurs. At unit efficiency every failure term vanishes and the original parity law is recovered.",
+      "clause": "independent-loss",
+      "conclusion": "The four option branches give the conditional law used when computing the Bell score in the strict-violation hypothesis.",
+      "definitions": "Two detections contribute the efficiency squared times the original mass. A single detection contributes one half times the efficiency and its complement. Two failures contribute the complement squared.",
+      "dependencies": "The loss rule is Cope's equation three applied to the uniform marginals of the equation seven box.",
+      "hypotheses": "The parties retain outputs independently at the same efficiency and the successful original marginals are uniform.",
+      "nonvacuity": "For physical efficiencies the options give nonnegative masses with total one at each input pair.",
+      "quantifiers": "The loss formula applies at all input pairs and for the common physical efficiency. The option cases cover all nine pairs of outputs.",
+      "scope_and_credit": "The loss rule uses Cope's equal independent efficiencies for the two parties. Each party's local response may emit failure at any input.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The quantifier includes the constant all-failure strategies and every strategy where only some inputs return failure.",
+      "clause": "local-validity",
+      "conclusion": "By linearity the deterministic checks imply the bound on all local tables, and the bound on the polytope includes each deterministic table.",
+      "definitions": "Each such function pair selects exactly one outcome pair per input pair. The local polytope is the convex hull of these deterministic tables.",
+      "dependencies": "The convex-hull description and linear Bell score are given in the preliminaries on page two. The formula is a finite sum.",
+      "hypotheses": "The coefficient sum selected by each response pair is at most the same real bound in the outer binders.",
+      "nonvacuity": "There are three to the seventh deterministic pairs. They include valid strategies with both parties always detecting.",
+      "quantifiers": "The hypothesis checks every pair of input-dependent functions, one from each party's own input set into its full three-element output set.",
+      "scope_and_credit": "The general validity condition uses Cope's upper-bound convention from the main text. The supplement's lower-bound convention is recovered by negating the coefficient table and bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Unit efficiency is included. At the threshold equality is allowed because strict violation is required only at efficiencies above it.",
+      "clause": "same-witness-above-threshold",
+      "conclusion": "The second implication premise encodes a single witness for the entire physical interval above the no-signalling threshold.",
+      "definitions": "The score pairs each real coefficient with the lossy generalized PR box at its matching input and output indices.",
+      "dependencies": "Page six gives the threshold and defines optimality by violation at all higher efficiencies. The supplementary example uses the equivalent lower-bound sign.",
+      "hypotheses": "For every real efficiency strictly above five ninths and at most one, the score is strictly greater than the local bound.",
+      "nonvacuity": "The efficiency interval includes one. Cope establishes locality up to the threshold and exhibits a single witnessing inequality in equation thirteen.",
+      "quantifiers": "One coefficient table and bound are fixed before the universal efficiency quantifier. The inner sum ranges over all three outputs on both sides.",
+      "scope_and_credit": "Cope's optimality criterion and the three-by-four threshold specify the premise. The source's particular facet witnesses the threshold.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The pair of Bob indices that demonstrates the difference may depend on both of Alice's universally chosen values.",
+      "clause": "alice-distinction",
+      "conclusion": "For fixed Alice input, the coefficient profile for failure differs from the profile for each of her two successful outputs.",
+      "definitions": "The first index on the outcome side is Alice's. Failure is none and the successful output is some a. The Bob comparison output may itself be failure.",
+      "dependencies": "The coefficient-equality criterion for a lifted outcome is described on page six. The appendix asks whether all-input distinction is necessary.",
+      "hypotheses": "The conclusion uses the same locally valid coefficient table that satisfies strict violation throughout the efficiency interval.",
+      "nonvacuity": "Bob has four input choices and three output choices. Equality of the two profiles at every one of the twelve pairs would violate this clause.",
+      "quantifiers": "For every Alice input and each successful Alice output, at least one Bob input and one Bob output yield unequal coefficients.",
+      "scope_and_credit": "This is the Alice conjunct of Cope's original question. His exhibited inequality illustrates the property for one witness.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "All four Bob inputs are included. The particular Alice comparison pair may vary between Bob's two successful outputs at a single setting.",
+      "clause": "bob-distinction",
+      "conclusion": "For fixed Bob input, the coefficient profile for failure differs from the profile for each of his two successful outputs.",
+      "definitions": "The second index on the outcome side is Bob's. Failure is none and the successful output is some b. The Alice comparison output may itself be failure.",
+      "dependencies": "The supplement asks about all input choices. The page six lifted-outcome criterion applies on the Bob side as well.",
+      "hypotheses": "This conjunct applies to the same coefficient table and the same two witness premises as the Alice conjunct.",
+      "nonvacuity": "Alice has three input choices and three output choices. Equality of the profiles at all nine pairs would violate this clause.",
+      "quantifiers": "For every Bob input and each successful Bob output, at least one Alice input and one Alice output yield unequal coefficients.",
+      "scope_and_credit": "This is the Bob conjunct of Cope's original question. A single merged profile on either side would give a negative answer.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8e5e150774b4ab79a4163606f90ea2e64f473ab1c42016484de667a737276bb9",
+  "repository": "lean4human/L4H-20261211-092133-84DD-AsymmetricBellWitnessDistinguishesFailureAtEveryInput",
+  "reviewer_operation": "site-review-MFIAOBrzN4nwXJdH2UHGK9H5xZY5l86tgyTfPMTycPo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Cope's explicit open question spans printed pages ten and eleven before equation thirteen. The frozen statement preserves the fixed generalized PR box, both independent loss rules for one detection, the two joint loss cases, the deterministic local-polytope test, and the same Bell inequality's strict violation at all physical efficiencies above five ninths. Its conclusion tests each successful value at every input of both parties by comparing the entire corresponding coefficient profile with that for failure. The conjunction is the positive necessity proposition. Its negation gives a witness that merges failure with some successful value at at least one input of either party. The appendix describes equation thirteen as a facet example and leaves necessity open. Cope's symmetric threshold conjecture and the later refutation of it involve a different target.",
+  "source_digest": "aa07df010b4a9d72841e8a1da2491cbbdeea9888a469bd66f9a831df754a32cb",
+  "target_id": "proposition"
+}
